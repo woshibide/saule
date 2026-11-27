@@ -37,7 +37,9 @@ Remove them after successful login.
 After handoff, use the live Panel for editorial changes and fortrabbit backups for recovery.
 
 Push proposed designs to `design-preview` for the [static approval site](https://woshibide.github.io/saule/).
-GitHub Pages uses the Actions publishing source.
+GitHub Pages uses the Actions publishing source with the `design-preview` branch allowed on the `github-pages` environment.
+Check Actions for a successful run at the preview commit before sharing.
+If a push does not schedule a run, use **Actions → Design approval preview → Run workflow**, select `design-preview`, or run `gh workflow run pages.yml --ref design-preview`.
 Only the preview branch deploys that site; merge approved designs into `main` when ready for a production release.
 Preview content comes from the repository.
 The exporter supports this portfolio's homepage, 404, screenshot, font files and license notices.
