@@ -1,0 +1,65 @@
+title: Homepage
+
+options:
+  delete: false
+  changeSlug: false
+  changeStatus: false
+  changeTemplate: false
+  duplicate: false
+
+tabs:
+  content:
+    label: Content
+    fields:
+      introduction:
+        label: Introduction
+        type: textarea
+        required: true
+        buttons:
+          - bold
+          - italic
+        help: Use Markdown for formatting. Leave a blank line to start a new paragraph.
+      interviews:
+        label: Right column
+        type: textarea
+        buttons:
+          - bold
+          - italic
+        help: "Write Markdown here. For a linked list item, use - [Interview title](https://example.com)."
+      contactEmail:
+        label: Email address
+        type: email
+        help: Shown as plain text above the links. Leave empty to hide.
+      links:
+        label: Links
+        type: structure
+        fields:
+          label:
+            label: Link text
+            type: text
+            required: true
+          destination:
+            label: Destination
+            type: link
+            required: true
+            options:
+              - url
+  social:
+    label: Social preview
+    fields:
+      socialTitle:
+        label: Preview title
+        type: text
+        placeholder: "{{ site.title }}"
+        help: Defaults to the site name.
+      socialDescription:
+        label: Preview description
+        type: textarea
+        buttons: false
+        placeholder: "{{ page.introduction }}"
+        help: Defaults to the homepage introduction.
+      socialImageAlt:
+        label: Image description
+        type: text
+        placeholder: "Screenshot of {{ site.title }}’s homepage"
+        help: Alternative text for the automatically generated homepage screenshot.

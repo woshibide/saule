@@ -1,0 +1,7 @@
+{
+  "name": "saule-social-preview",
+  "private": true,
+  "dependencies": {
+    "puppeteer": "^25.19.0"
+  }
+}

@@ -1,0 +1,120 @@
+Title: Home
+
+----
+
+Introduction:
+
+Saulė is a jolly Lithuanian interior designer. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+Hire me asap or you will regret, thank you
+
+----
+
+Interviews:
+
+## Press
+
+- [Magazine interview, Oct 2026, Vilnius, Lithuania](https://google.com)
+- [Studio visit, Sep 2026, Berlin, Germany](https://google.com)
+- [The borrowed kitchen, Aug 2026, Riga, Latvia](https://google.com)
+- [Portrait in plywood, Jul 2026, Milan, Italy](https://google.com)
+- [Inside the pink flat, Jun 2026, Rotterdam, Netherlands](https://google.com)
+- [One chair, three lives, May 2026, Brno, Czechia](https://google.com)
+- [Breakfast with Saulė, Apr 2026, Copenhagen, Denmark](https://google.com)
+- [Rooms after dark, Mar 2026, Porto, Portugal](https://google.com)
+
+## Talks
+
+- [Who owns the hallway?, Feb 2026, Tallinn, Estonia](https://google.com)
+- [Designing for dusk, Jan 2026, Ghent, Belgium](https://google.com)
+- [The useful corner, Dec 2025, Helsinki, Finland](https://google.com)
+- [Notes on Baltic light, Nov 2025, Lisbon, Portugal](https://google.com)
+- [When furniture moves, Oct 2025, Vienna, Austria](https://google.com)
+- [In praise of linoleum, Sep 2025, Lyon, France](https://google.com)
+
+## Teaching
+
+- [First-year spatial studies, Aug 2025, Stockholm, Sweden](https://google.com)
+- [Reading a floor plan, Jul 2025, Kaunas, Lithuania](https://google.com)
+- [Material diaries, Jun 2025, Warsaw, Poland](https://google.com)
+- [Domestic rituals seminar, May 2025, Vilnius, Lithuania](https://google.com)
+- [Final studio critiques, Apr 2025, Berlin, Germany](https://google.com)
+
+## Workshops
+
+- [Bend a lampshade, Mar 2025, Riga, Latvia](https://google.com)
+- [Build a paper room, Feb 2025, Milan, Italy](https://google.com)
+- [Cast a door handle, Jan 2025, Rotterdam, Netherlands](https://google.com)
+- [Dye with onion skins, Dec 2024, Brno, Czechia](https://google.com)
+- [Draw by touch, Nov 2024, Copenhagen, Denmark](https://google.com)
+- [Weave a room divider, Oct 2024, Porto, Portugal](https://google.com)
+- [Make a tile alphabet, Sep 2024, Tallinn, Estonia](https://google.com)
+
+## Awards
+
+- [Small Rooms Prize, Aug 2024, Ghent, Belgium](https://google.com)
+- [Daylight Study Mention, Jul 2024, Helsinki, Finland](https://google.com)
+- [Emerging Maker Medal, Jun 2024, Lisbon, Portugal](https://google.com)
+- [Adaptive Reuse Commendation, May 2024, Vienna, Austria](https://google.com)
+- [Public Bench Award, Apr 2024, Lyon, France](https://google.com)
+
+## Publications
+
+- [A Pocket of Staircases, Mar 2024, Stockholm, Sweden](https://google.com)
+- [Curtains for Winter, Feb 2024, Kaunas, Lithuania](https://google.com)
+- [Kitchen Table Atlas, Jan 2024, Warsaw, Poland](https://google.com)
+- [Doorways, Issue Three, Dec 2023, Vilnius, Lithuania](https://google.com)
+- [Field Notes on Cork, Nov 2023, Berlin, Germany](https://google.com)
+- [Seven Borrowed Rooms, Oct 2023, Riga, Latvia](https://google.com)
+- [Index of Handles, Sep 2023, Milan, Italy](https://google.com)
+- [The Spare Key, Aug 2023, Rotterdam, Netherlands](https://google.com)
+- [Soft Partitions, Jul 2023, Brno, Czechia](https://google.com)
+
+## Selected Exhibitions
+
+- [An Empty Apartment, Jun 2023, Copenhagen, Denmark](https://google.com)
+- [Borrowed Light, May 2023, Porto, Portugal](https://google.com)
+- [The Long Table, Apr 2023, Tallinn, Estonia](https://google.com)
+- [Threshold Studies, Mar 2023, Ghent, Belgium](https://google.com)
+- [Domestic Weather, Feb 2023, Helsinki, Finland](https://google.com)
+- [Night at the Showroom, Jan 2023, Lisbon, Portugal](https://google.com)
+- [A Shelf for Two, Dec 2022, Vienna, Austria](https://google.com)
+
+----
+
+Contactemail: labas@saule-andrejevaite.com
+
+----
+
+Links:
+
+- 
+  label: Instagram
+  destination: https://www.instagram.com/
+- 
+  label: LinkedIn
+  destination: https://google.com
+- 
+  label: Arena
+  destination: https://are.na
+- 
+  label: Substack
+  destination: https://google.com
+
+----
+
+Socialtitle: 
+
+----
+
+Socialdescription: 
+
+----
+
+Socialimagealt: 
+
+----
+
+Uuid: lhxap1xqnmivjody

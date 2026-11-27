@@ -1,0 +1,10 @@
+title: Portfolio
+
+sections:
+  homepage:
+    type: pages
+    headline: Homepage
+    templates:
+      - home
+    status: published
+    create: false

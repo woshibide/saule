@@ -1,0 +1,12 @@
+title: Editor
+
+permissions:
+  access:
+    system: false
+    users: false
+  users: false
+  user:
+    changeRole: false
+  pages:
+    create: false
+    delete: false

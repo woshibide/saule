@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/www"
+if [ -x /opt/homebrew/opt/php@8.5/bin/php ]; then
+    PATH="/opt/homebrew/opt/php@8.5/bin:$PATH"
+    export PATH
+fi
+if [ ! -d ../node_modules/puppeteer ]; then
+    if [ -x /Applications/Chromium.app/Contents/MacOS/Chromium ] || [ -n "${PUPPETEER_EXECUTABLE_PATH:-}" ]; then
+        (cd .. && PUPPETEER_SKIP_DOWNLOAD=true npm ci)
+    else
+        (cd .. && npm ci && npx puppeteer browsers install chrome)
+    fi
+fi
+if [ ! -f vendor/autoload.php ] || [ ! -f site/plugins/kirby-paparazzi/index.php ]; then
+    composer install --no-interaction
+fi
+exec composer start

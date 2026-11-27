@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kirby Portfolio Release"
+  short_description: "Ship a Kirby portfolio and a static design preview"
+  default_prompt: "Use $kirby-portfolio-release to ship an approved Kirby site and prepare the client handoff."

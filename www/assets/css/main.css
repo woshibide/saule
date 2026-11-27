@@ -1,0 +1,170 @@
+:root {
+  --type-size: 1.5rem;
+  --space-xs: calc(var(--type-size) / 6);
+  --space-sm: calc(var(--type-size) * 2 / 3);
+  --space-md: var(--type-size);
+  --space-lg: calc(var(--space-sm) * 2);
+
+  --space-xl: calc(var(--type-size) * 2);
+
+  --page-margin: var(--space-lg);
+  --grid-gap: var(--space-sm);
+  --columns: 12;
+  --color-text: #0d75ff;
+  --color-background: #fff;
+  --color-link: #0d75ff;
+  --color-link-hover: oklch(from var(--color-link) l calc(c * 1.5) h);
+}
+
+html {
+  font-size: 12px;
+}
+
+body {
+  margin: var(--page-margin);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font: var(--page-font, var(--type-size)/1.25 serif);
+  padding-block: calc(2 * var(--space-lg));
+  padding-inline: calc(3 * var(--space-lg));
+}
+
+a:any-link {
+  text-decoration: none;
+  color: var(--color-link);
+}
+
+a:any-link:hover,
+a:any-link:focus-visible {
+  text-decoration: underline;
+  color: var(--color-link-hover);
+}
+
+.portfolio {
+  /* Use page margins for outer whitespace and reserve empty tracks for gaps between sections. */
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  container-type: inline-size;
+  row-gap: var(--space-md);
+  align-items: start;
+}
+
+.profile {
+  align-self: stretch;
+  grid-column: 1 / span 6;
+}
+
+.interviews {
+  grid-column: span 4 / -1;
+}
+
+.profile,
+.interviews {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.introduction {
+  max-width: 75ch;
+}
+
+.introduction > p:has(+ p) {
+  margin-block-end: var(--space-xs);
+}
+
+.introduction > p ~ p {
+  text-indent: calc((100cqi + var(--grid-gap)) / var(--columns));
+}
+
+.portfolio img {
+  max-width: 100%;
+  height: auto;
+}
+
+.portfolio pre {
+  overflow-x: auto;
+}
+
+.portfolio :is(ul, ol) {
+  list-style: none;
+  margin-block: 0 var(--space-md);
+  padding-inline-start: 0;
+}
+
+.portfolio li {
+  position: relative;
+  padding-inline-start: var(--space-lg);
+}
+
+.portfolio li::before {
+  /* content: "\2014" / ""; */
+  position: absolute;
+  inset-inline-start: 0;
+}
+
+.portfolio li + li {
+  margin-block-start: var(--space-xs);
+}
+
+.interviews h2 {
+  font: inherit;
+  margin: 0 0 var(--space-sm);
+}
+
+.interviews :is(ul, ol) + h2 {
+  margin-block-start: var(--space-xl);
+}
+
+p {
+  margin: 0 0 var(--space-md);
+  overflow-wrap: anywhere;
+}
+
+.contact-details {
+  position: sticky;
+  inset-block-start: var(--page-margin);
+  z-index: 1;
+  background-color: var(--color-background);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.revision {
+  margin-block-start: var(--space-xl);
+  padding-block-start: var(--space-sm);
+}
+
+.error-page h1 {
+  margin: 0 0 var(--space-md);
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --columns: 4;
+    --page-margin: var(--space-sm);
+    --type-size: 1.25rem;
+  }
+
+  .portfolio {
+    display: block;
+    padding-block-start: 0;
+  }
+
+  .profile {
+    display: contents;
+  }
+
+  .contact-details {
+    padding-block-end: var(--space-sm);
+    box-shadow: 0 calc(-1 * var(--page-margin)) var(--color-background);
+  }
+
+  .interviews {
+    margin-block-start: var(--space-md);
+  }
+}
