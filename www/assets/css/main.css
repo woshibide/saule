@@ -150,6 +150,10 @@ p {
     --type-size: 1.25rem;
   }
 
+  body {
+    padding-inline: calc(1 * var(--space-lg));
+  }
+
   .portfolio {
     display: block;
     padding-block-start: 0;
