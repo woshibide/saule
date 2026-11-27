@@ -28,6 +28,8 @@ Follow the deployment to completion and verify the public homepage, missing-page
 
 Branch the approved source to a dedicated preview branch.
 Run the exporter with the actual Pages base URL, including repository subpath, and deploy a clean static artifact through GitHub Actions.
+When enabling Actions-based Pages on a fresh repo, add the preview branch to the github-pages environment’s allowed deployment branches.
+A successful artifact build can still be rejected at this publishing step.
 Allowlist rendered public routes and referenced assets.
 Confirm that preview-only changes cannot deploy to production and that publishing a preview cannot overwrite live Panel content.
 Verify the published preview and a deep asset link after the Actions run succeeds.
