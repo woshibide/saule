@@ -49,5 +49,3 @@ To build locally, install the locked Composer and Node dependencies, set `SITE_U
 On fortrabbit the release contains a pre-rendered social image because the PHP runtime lacks Chromium.
 Before a production design release, regenerate `release-assets/home.png` from the approved homepage.
 Local Kirby and the Pages build retain their own screenshot generation.
-
-The reusable [release skill](skills/kirby-portfolio-release/SKILL.md) includes the client handoff checklist.
