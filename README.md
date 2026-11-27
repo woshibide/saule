@@ -27,7 +27,9 @@ Clear the Paparazzi cache on deployment when changing the homepage template.
 
 ## Releases and design approvals
 
-Production runs on [fortrabbit](https://saule.frbit.cloud) from `main` in [woshibide/saule](https://github.com/woshibide/saule).
+The public release is a static design approval preview.
+The existing fortrabbit app is linked to [woshibide/saule](https://github.com/woshibide/saule), with production deployment deferred.
+The following production settings are prepared for a later approved launch.
 The deploy file installs Composer dependencies in `www/` and distributes that directory.
 The post-deploy step seeds content once and preserves subsequent Panel edits and accounts.
 Supply `PORTFOLIO_EDITOR_EMAIL` and `PORTFOLIO_EDITOR_PASSWORD` through hosting variables for first provisioning only.
@@ -36,7 +38,7 @@ After handoff, use the live Panel for editorial changes and fortrabbit backups f
 
 Push proposed designs to `design-preview` for the [static approval site](https://woshibide.github.io/saule/).
 GitHub Pages uses the Actions publishing source.
-Only the preview branch deploys that site; merge approved design changes into `main` to release them.
+Only the preview branch deploys that site; merge approved designs into `main` when ready for a production release.
 Preview content comes from the repository.
 The exporter supports this portfolio's homepage, 404, screenshot, font files and license notices.
 Add explicit export handling if introducing new routes or uploaded media.

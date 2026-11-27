@@ -10,6 +10,9 @@ Reuse the existing hosting environment and record trial expiry in the owner's ti
 Check the approved page anonymously and inspect every file destined for a public repository.
 Select only used, distributable assets and licenses; keep local accounts, credentials, unused commercial font files and intake documents out of Git.
 
+For a preview-only release, publish the static approval site and draft review instructions.
+Defer hosting changes and editor onboarding until production launch is requested.
+
 ## Production
 
 Connect the repository at app level, then bind the production environment to the approved release branch.
