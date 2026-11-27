@@ -1,13 +1,11 @@
 apiVersion: 1.0
 build:
   buildCommands:
-    - cd www && composer install --no-dev --prefer-dist --no-interaction --no-progress
+    - composer --working-dir=www install --no-dev --prefer-dist --no-interaction --no-progress
     - cp release-assets/home.png www/home.png
     - cp -R www/content www/site/release-seed
   postDeployCommands:
     - php site/release.php
-  cachedDirectories:
-    - www/vendor
 distribution:
   gitSourceDirectory: www
   strategy: replace
